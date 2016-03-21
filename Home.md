@@ -11,5 +11,5 @@
 * [SQL](https://github.com/bc24/IBB/tree/master/SQL)
 
 ***
->Außerdem bitte ich allen Fachinformatiker Lernmaterial zum üben auf [IBB-Fisi.de](http://ibb-fisi.de)
+>Außerdem biete ich allen Fachinformatiker Lernmaterial zum üben auf [IBB-Fisi.de](http://ibb-fisi.de)
 >Für alle die weitere Möglichkeiten suchen sich auszutauschen habe ich ein Forum erstellt was Sie auf [IBB-Forum.comn](http://ibb-forum.com) finden!
